@@ -26,7 +26,6 @@ _Warning_: We had to change the partition size on the ESP32 in order to 'fit' al
 1. Download [esptool](https://github.com/espressif/esptool/releases) binary for your PC or MAC.
 1. Download the ESP32 bootloader, such as 
    * https://github.com/Aircoookie/WLED/releases/download/v0.13.3/esp32_bootloader_v4.bin
-   * or https://github.com/espressif/arduino-esp32/blob/2.0.4/tools/sdk/esp32/bin/bootloader_dio_80m.bin
 1. Download the sound reactive binary, such as https://github.com/atuline/WLED/releases
 1. Plug the ESP32 board into your computer.
 1. Optionally determine which Com port it uses. You could use NodeMCU-PyFlasher to do this, but don't flash the binary with it.
