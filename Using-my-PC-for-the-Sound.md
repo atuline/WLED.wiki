@@ -9,6 +9,8 @@ To answer this question, not directly, except for the line-out signal. Although 
 
 All that being said, LedFx (as found at https://github.com/LedFx/LedFx) may be just the solution for this use case. Since WLED supports UDP, DDP, and E1.31 DMX protocols, you can use the sound reactive LedFx running on your PC to control a WLED device. There's an excellent video on setting this environment up at https://www.youtube.com/watch?v=ipSfQdfX4fE
 
-LedFx will then directly control the LED's on your WLED device, although you can still revert to native WLED animations.
+LedFx will then directly control the LED's on your WLED device, although you can still revert to native WLED animations. According to the author:
+
+"Feed windows audio output (in a processed form) to sound reactive wled instances without huge and complicated apps."
 
 Another option is a SoundReactive WLED audio streamer for windows [SR-WLED-audio-server-win](https://github.com/Victoare/SR-WLED-audio-server-win) from /u/victoare on Reddit.
