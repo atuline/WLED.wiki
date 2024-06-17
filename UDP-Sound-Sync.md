@@ -1,10 +1,10 @@
 # Sound Sync
 
+UDP Sound Sync is a feature to synchronize (share) the sound input of a 'master' device with one or more 'slave' devices. All devices must be running WLED audioreactive, and they must be in the same local network. 
+
 If you have more than one device or wish to use [Line Input](Line-Input) but your audio source is not right next where your LEDs are, then Audio Sync is the feature you need, no need for multiple mics or long cables. Sound Sync is different from direct LEDs control using protocols like E1.31, DMX, DDP or AdaLight. For the WLED instance that you wish to be the source, simply set the Sync mode in the Audio Reactive module to Send and then use Recieve on all the WLED instances you wish to use the data.
 
 You might have a setup something like this or just a simple wired line-in rather than Bluetooth or Chromecast <img src="https://media.discordapp.net/attachments/853969074311659570/1120723508717158510/WLED_Audio_Routing_Diagram.png"/> 
-
-UDP Sound Sync is a feature to synchronize (share) the sound input of a 'master' device with one or more 'slave' devices. All devices must be running the same release of SR WLED, and they must be in the same local network. Sound Sync is not availeable in "upstream" WLED by Aircookie. Sound Sync is also different from direct LEDs control using protocols like E1.31, DMX, DDP or AdaLight.
 
 UDP Sound Sync does not sync the actual animations, but rather transmits summary audio sampling information to several devices that still run their own animations locally. In a nutshell, it means that several devices can share a single audio source.
 
