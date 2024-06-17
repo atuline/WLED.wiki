@@ -65,7 +65,7 @@ The V2 format expects that AGC is performed by the sender, so there is no need t
 SR-WLED 0.13.3 still sends out V1 format, however it is able to receive and decode V2 format, too.
 
 ## values
-* In general, all sample data is scaled to be in the range of [0...255], to make effects happy. For the values transmitted as `float`, additional accuracy can be provided by using the fraction part of the number - for example `sampleSmth= 127.125`. Samples transmitted  are the max value from approx 20 milliseconds of sampling.
+* In general, all sample data is scaled to be in the range of [0...255], to make effects happy. For the values transmitted as `float`, additional accuracy can be provided by using the fraction part of the number - for example `sampleSmth= 127.125`. Samples transmitted  are the max value from approx 20 milliseconds of sampling, with AGC gain already applied.
 * fftResult[16] are [16 frequency "channels"](https://github.com/MoonModules/WLED/blob/fc173b3bc00694e59b653ca230133052b5476c05/usermods/audioreactive/audio_reactive.h#L733-L760), values in the range of [0...255]
 * uint8_t samplePeak: 0 if no peak, 1 if peak
 * FFT_MajorPeak: strongest frequency from the FFT analysis, in Hz.
