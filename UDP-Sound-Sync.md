@@ -72,6 +72,8 @@ SR-WLED 0.13.3 still sends out V1 format, however it is able to receive and deco
 * FFT_Magnitude: amplitude of the strongest frequency- in units that only the ArduinoFFT library knows 🤷 . Typical range is [0... 4096].
 
 
+## Using a PC as source (PC audio to WLED) 
+For windows, there is **WledSRServer** (<https://github.com/Victoare/SR-WLED-audio-server-win>) which is a small application that is doing the audio capturing, FFT computation and packet sending on the system. It sends out V2 packets. 
 
 ## What else ?
 
