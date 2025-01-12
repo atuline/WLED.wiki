@@ -66,7 +66,7 @@ UDP_SYNC_HEADER is a versioning number that's defined in audio_reactive.h
 ```
 Caution: 
 * this is a C language "packed struct", so you can see padding bytes as gaps.
-* binary formats are the ones utilized by the esp32 compiler (float is 4bytes signed, uint8_t is one byte unsigned)
+* binary formats are the ones utilized by the esp32 compiler (float is 4bytes, uint8_t is one byte unsigned)
 * make sure that "reserved" and "gap" fields are initialized to `0`.
 
 
