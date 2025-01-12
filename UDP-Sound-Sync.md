@@ -40,6 +40,9 @@ struct audioSyncPacket {
 ```
 
 UDP_SYNC_HEADER is a versioning number that's defined in audio_reactive.h
+* this is a C language "struct". Due to padding performed by gcc, the actual V1 package is slightly bigger; it includes "padding bytes" for aligning struct members to word boundaries.
+* make sure that "reserved" and "gap" fields are initialized to `0`.
+
 
 ### V2 Format - WLED version >= 0.14.0 (including MoonModules fork)
 
@@ -62,7 +65,7 @@ UDP_SYNC_HEADER is a versioning number that's defined in audio_reactive.h
 
 ```
 Caution: 
-* this is a C language "struct". Due to padding performed by gcc, the actual package is slightly bigger; it includes "padding bytes" for aligning struct members to word boundaries.
+* this is a C language "packed struct", so you can see padding bytes as gaps.
 * make sure that "reserved" and "gap" fields are initialized to `0`.
 
 
