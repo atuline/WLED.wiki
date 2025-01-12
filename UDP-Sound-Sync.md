@@ -24,6 +24,8 @@ In order to change the UDP Sync Mode (Disabled/Transmit/Receive), you need to po
 When an ESP32 is configured for audio transmission, it will connect to a UDP Multicast address, and begin sending a single UDP Multicast packet containing the data used to generate sound-reactive animations out to any other devices that are configured to receive on the same network.  The following information is transmitted:
 
 ### V1 format, used in SR WLED up to 0.13.x
+the V1 format is not recommended for new development, as every WLED variant (since 0.13.3) can parse the V2 format.
+
 ```c++
 #define UDP_SYNC_HEADER "00001"
 struct audioSyncPacket {
